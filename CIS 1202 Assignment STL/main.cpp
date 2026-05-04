@@ -1,3 +1,7 @@
+// Carter Cox
+// 5/3/26
+// CIS 1202 Assignment STL
+
 #include <iostream>
 using namespace std;
 
